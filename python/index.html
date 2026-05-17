@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEAD / PYTHON BOT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0b0f;
+            font-family: 'SF Mono', 'Fira Code', 'Inter', monospace;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 680px;
+            width: 100%;
+            border-left: 3px solid #00ccff;
+            background: #0f0f14;
+            padding: 2.5rem 2rem;
+            box-shadow: -8px 8px 0 #00ccff20;
+        }
+
+        /* заголовок — смесь */
+        .title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .blue {
+            color: #00ccff;
+        }
+
+        .purple {
+            color: #b77cff;
+        }
+
+        /* текст */
+        .text {
+            font-size: 1rem;
+            color: #ddddee;
+            line-height: 1.6;
+            margin-bottom: 1.8rem;
+        }
+
+        .highlight {
+            color: #b77cff;
+            font-weight: 600;
+        }
+
+        .token-block {
+            background: #08080c;
+            border-left: 4px solid #ff5e00;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+            color: #bbbbdd;
+        }
+
+        .token-block span {
+            color: #ffaa44;
+            font-weight: bold;
+        }
+
+        .warning {
+            color: #ff8866;
+            font-size: 0.85rem;
+            margin-top: 1rem;
+            padding: 0.8rem 0;
+            border-top: 1px solid #222;
+        }
+
+        /* кнопка */
+        .btn {
+            margin-top: 2rem;
+        }
+
+        .jmyak {
+            display: inline-block;
+            background: #00ccff;
+            color: #0b0b0f;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.3rem;
+            padding: 0.8rem 2rem;
+            letter-spacing: 1px;
+            transition: none;
+            box-shadow: 4px 4px 0 #0b0b0f;
+            border: 1px solid #00ccff;
+        }
+
+        .jmyak:hover {
+            background: #b77cff;
+            border-color: #b77cff;
+            box-shadow: 2px 2px 0 #0b0b0f;
+            transform: translate(2px, 2px);
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #222;
+            margin: 1.5rem 0;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 1.5rem;
+            }
+            .title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- заголовок: голубой + фиолетовый -->
+        <div class="title">
+            <span class="blue">СОЗДАНИЕ БОТА</span><br>
+            <span class="purple">НА PYTHON</span>
+        </div>
+
+        <div class="text">
+            Приветствую, я создаю ботов для людей, на <span class="highlight">👨‍💻 Python</span>.
+        </div>
+
+        <div class="text">
+            Но что нужно, чтобы я создал вам бота?<br>
+            Типы — у каждого свой <span class="highlight">TOKEN</span>. И кстати, зачем он нужен? 🤔
+        </div>
+
+        <div class="token-block">
+            ‼️ <span>Секретный TOKEN</span> — это токен от Telegram-бота.<br>
+            Этот токен <strong style="color:#ff8855">запрещено показывать своему другу</strong>. Даже если вы ему доверяете.<br>
+            Этот токен должен быть только у меня и у тебя.
+        </div>
+
+        <div class="warning">
+            ⚠️ Никому не отправляй токен. Только разработчику.
+        </div>
+
+        <hr>
+
+        <div class="btn">
+            <a href="https://t.me/nothied?text=startToken:start" class="jmyak">
+                ЖМЯК
+            </a>
+        </div>
+    </div>
+</body>
+</html>
